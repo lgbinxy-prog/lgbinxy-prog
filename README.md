@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+#Work
+-I mainly work with bioinformatics, looking at colorectal cancer datasets and trying to find useful patterns of gene expression.
+-I don't really have formal training in programming, so my knowledgebase is sporadic
+-It seems to me 
+-I could live my life
+-A lot better than I think I am
+-I guess that's why they call me
+-Bioinformatician!
